@@ -73,6 +73,8 @@ type, e.g. a `fix:` that closes a vulnerability), not a title type.
 > - exactly **one ownership label — `filigran team` or `community`**;
 > - optionally **`vibe-coded`** — an AI-assisted change the author reviews before
 >   requesting others' review;
+> - optionally **`ai-factory`** — a change produced by the AI software engineering
+>   factory and reviewed by an engineer;
 > - **language** labels (`javascript`, `python`, `java`, `go`, `rust`,
 >   `typescript`, …) and the **`dependencies`** label, both applied automatically
 >   by GitHub/Renovate.
@@ -92,7 +94,8 @@ type, e.g. a `fix:` that closes a vulnerability), not a title type.
   `filigran support`, `partner support`, `enterprise edition`.
 - **Security**: `security`.
 - **PR review**: `vibe-coded` (an AI-assisted pull request the author reviews
-  before requesting others' review).
+  before requesting others' review), `ai-factory` (a pull request produced by the
+  AI software engineering factory and reviewed by an engineer).
 - **CLA**: `cla:pending`, `cla:signed`, `cla:exempt`.
 - **Automation**: `dependencies`, `javascript`, `python`, `java`, `do not merge`.
 
@@ -104,8 +107,9 @@ On top of the shared labels above, repositories define their own area/scope
 labels (e.g. `frontend`, `backend`, `connector: <name>`, `collector: <name>`,
 `agents`, `authentication`). They add routing context and an issue may carry
 more than one. They are **issue-only** — like type and workflow labels, they are
-**not** added to pull requests (a PR carries only ownership, `vibe-coded` and the
-automatic language / `dependencies` labels). They are not listed in `labels.yml`.
+**not** added to pull requests (a PR carries only ownership, `vibe-coded`,
+`ai-factory` and the automatic language / `dependencies` labels). They are not
+listed in `labels.yml`.
 
 All label names are **lowercase**. Repository-specific labels use a neutral grey
 color (`ededed`); only the shared labels above carry color, so the common
@@ -125,8 +129,9 @@ taxonomy stands out consistently across every Filigran repository.
       `documentation`) matches the title prefix, and the GitHub **Type** field
       (Feature / Bug / Task) is set to match
 - [ ] **Pull requests:** one ownership label (`filigran team` / `community`),
-      optionally `vibe-coded` and the automatic language / `dependencies` labels —
-      and **no other label** (type, area/scope and workflow labels are issue-only)
+      optionally `vibe-coded` and / or `ai-factory`, the automatic language /
+      `dependencies` labels — and **no other label** (type, area/scope and
+      workflow labels are issue-only)
 - [ ] Issues: area labels added where useful
 - [ ] No deprecated labels
 - [ ] Commits are signed and the PR is linked to an issue

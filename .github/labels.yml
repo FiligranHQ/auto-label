@@ -110,6 +110,9 @@
 - name: vibe-coded
   color: "a371f7"
   description: "PR: AI-assisted change — the author reviews it before requesting others' review."
+- name: ai-factory
+  color: "0e7490"
+  description: "PR: produced by the AI software engineering factory, reviewed by an engineer."
 
 # ── PR / dependency automation ──
 - name: dependencies
