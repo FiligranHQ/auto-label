@@ -129,8 +129,9 @@ taxonomy stands out consistently across every Filigran repository.
       `documentation`) matches the title prefix, and the GitHub **Type** field
       (Feature / Bug / Task) is set to match
 - [ ] **Pull requests:** one ownership label (`filigran team` / `community`),
-      optionally `vibe-coded` or `ai-factory`, and the automatic language /
-      `dependencies` labels — and **no other label** (type, area/scope and workflow labels are issue-only)
+      optionally `vibe-coded` and / or `ai-factory`, the automatic language /
+      `dependencies` labels — and **no other label** (type, area/scope and
+      workflow labels are issue-only)
 - [ ] Issues: area labels added where useful
 - [ ] No deprecated labels
 - [ ] Commits are signed and the PR is linked to an issue
