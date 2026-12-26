@@ -55,8 +55,8 @@ in [`.github/LABELS.md`](.github/LABELS.md). In short:
   AI-assisted change the author reviews first) and / or `ai-factory` (a change
   produced by the AI software engineering factory and reviewed by an engineer),
   and the automatic language / `dependencies` labels. Type, area/scope and
-  workflow labels are issue-only. Do not use the deprecated `enhancement` / `feature request` labels — use
-  `feature`. See [`.github/LABELS.md`](.github/LABELS.md) for the shared palette
+  workflow labels are issue-only. Do not use the deprecated
+  `enhancement` / `feature request` labels — use `feature`. See [`.github/LABELS.md`](.github/LABELS.md) for the shared palette
   ([`.github/labels.yml`](.github/labels.yml)).
 <!-- filigran-conventions:end -->
 
